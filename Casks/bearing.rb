@@ -3,8 +3,8 @@ cask "bearing" do
   # edit this one and copy it over — see packaging/homebrew/README.md for the per-release steps.
   #
   # These two are re-pointed per release and must move together — see the url note below.
-  version "2.1.1"
-  sha256 "904d1b0802ceb5132859b12167b0ae5394d48fef2c764e4a8853ec07c9dd1d2e"
+  version "2.2.0"
+  sha256 "308e942da0ba55e10b629c4b99c27cb0592e46cd41bbaafba1c14addf54c2207"
 
   # The zip carries no version in its name, so the tag in the URL is what selects the build.
   url "https://github.com/moberghr/bearing/releases/download/v#{version}/BearingSql-osx-Portable.zip"
